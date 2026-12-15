@@ -19,16 +19,16 @@
   "note_zh": "最低需求為依元件需求估計，尚未在低階電腦實測；本機 AI 翻譯為選用功能，沒有顯示卡時仍可使用字典翻譯。"
  },
  "latest": {
-  "version": "0.2.0",
-  "tag": "v0.2.0",
+  "version": "0.2.1",
+  "tag": "v0.2.1",
   "released_at": "2026-12-15",
   "prerelease": true,
-  "file_name": "AimSync-AI_0.2.0_x64-setup.exe",
-  "size_bytes": 75748751,
-  "sha256": "ae38b8f5c5f0c812f8f9468ab772add5e1866c22a915ba37cf09551a8c769312",
-  "download_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/download/v0.2.0/AimSync-AI_0.2.0_x64-setup.exe",
-  "page_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/tag/v0.2.0",
-  "notes_zh": "- 造型圖鑑改用 Riot Games 公開內容目錄（官方）：1443 款造型、2997 個炫彩、2746 個升級等級，每個炫彩使用自己的官方圖片；首次啟動即有資料，自動檢查更新並快取圖片。\n- 造型中心：每日商店、夜市（原價、折扣後價格、節省 VP）、願望清單、收藏特定炫彩、商店歷史紀錄（搜尋、匯出 CSV、刪除）。\n- 通知中心與 Windows 桌面通知，每種通知都可以個別開關。\n- 滑鼠：DPI 設定引導、免尺模式（不知道 DPI 也能比較靈敏度）、經查證的原廠規格與來源、DPI 來源標示、技術限制說明。\n- Google 登入（系統瀏覽器、PKCE、登入資訊以 Windows DPAPI 加密保存）、會員中心、授權序號兌換、帳號連接頁（Riot 帳號待官方授權）。\n- 新品牌標誌與程式圖示。\n- 導覽重新分為「主要功能」「造型中心」「個人中心」。\n- 軟體更新：啟動時讀取官方發布清單（GitHub Releases），顯示目前與最新版本、檔案大小、發布日期、數位簽章狀態與 SHA-256，可在瀏覽器開啟下載頁；有新版本時會通知，不會自動下載，也不會執行任何安裝檔。\n- AI 翻譯品質：以 120 則繁中／英文雙向訊息評測後修正站點字母大小寫、拼字容錯誤判（例如 close 被當成 Clove）與中英混合訊息漏譯；字典結果改由 AI 潤飾成通順句子；已安裝 qwen3:4b-instruct-2507 時預設使用（完整翻譯率 95.8%）。\n- AI 教練：沒有命中率的訓練模式不再被誤判為最弱項目。",
+  "file_name": "AimSync-AI_0.2.1_x64-setup.exe",
+  "size_bytes": 75762151,
+  "sha256": "638b0efaf4186568806db5dabe0fd65f447e4b92203b1225ef4c4333106316aa",
+  "download_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/download/v0.2.1/AimSync-AI_0.2.1_x64-setup.exe",
+  "page_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/tag/v0.2.1",
+  "notes_zh": "- 遊戲聊天自動翻譯可以直接選擇 VALORANT 遊戲視窗：移除先前自行加入的遊戲視窗鎖定，同意畫面擷取後以 Windows 官方畫面擷取介面讀取你框選的聊天區域；偵測到 VALORANT 時自動選取並記住。\n- 聊天訊息中英雙向翻譯：英文翻成中文、中文翻成英文，原文同時保留；OCR 可選「繁體中文（含英文）」。\n- 新增「檢查擷取」：逐步顯示 Windows 是否允許擷取、視窗是否最小化、是否設定禁止擷取、第一張畫面大小與全黑比例；失敗時顯示 Windows 回報的錯誤代碼。\n- 最小化的視窗也會列出並標示；設定禁止擷取的視窗會明確告知，不會繞過。\n- 使用隔離資料夾時，紀錄檔也寫入該資料夾。\n- 下載頁的 SHA-256 複製按鈕在瀏覽器拒絕剪貼簿權限時改用備用方式。",
   "known_issues": null,
   "signature": {
    "signed": false,
@@ -36,6 +36,23 @@
   }
  },
  "releases": [
+  {
+   "version": "0.2.1",
+   "tag": "v0.2.1",
+   "released_at": "2026-12-15",
+   "prerelease": true,
+   "file_name": "AimSync-AI_0.2.1_x64-setup.exe",
+   "size_bytes": 75762151,
+   "sha256": "638b0efaf4186568806db5dabe0fd65f447e4b92203b1225ef4c4333106316aa",
+   "download_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/download/v0.2.1/AimSync-AI_0.2.1_x64-setup.exe",
+   "page_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/tag/v0.2.1",
+   "notes_zh": "- 遊戲聊天自動翻譯可以直接選擇 VALORANT 遊戲視窗：移除先前自行加入的遊戲視窗鎖定，同意畫面擷取後以 Windows 官方畫面擷取介面讀取你框選的聊天區域；偵測到 VALORANT 時自動選取並記住。\n- 聊天訊息中英雙向翻譯：英文翻成中文、中文翻成英文，原文同時保留；OCR 可選「繁體中文（含英文）」。\n- 新增「檢查擷取」：逐步顯示 Windows 是否允許擷取、視窗是否最小化、是否設定禁止擷取、第一張畫面大小與全黑比例；失敗時顯示 Windows 回報的錯誤代碼。\n- 最小化的視窗也會列出並標示；設定禁止擷取的視窗會明確告知，不會繞過。\n- 使用隔離資料夾時，紀錄檔也寫入該資料夾。\n- 下載頁的 SHA-256 複製按鈕在瀏覽器拒絕剪貼簿權限時改用備用方式。",
+   "known_issues": null,
+   "signature": {
+    "signed": false,
+    "note_zh": "安裝檔目前沒有程式碼簽章憑證，Windows 可能顯示「Windows 已保護您的電腦」。請以 SHA-256 確認檔案完整後再執行。"
+   }
+  },
   {
    "version": "0.2.0",
    "tag": "v0.2.0",
