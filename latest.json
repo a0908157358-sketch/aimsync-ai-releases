@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "product": "AimSync AI",
+ "updated_at": "2026-12-15",
+ "requirements": {
+  "os": "Windows 10（1809 以上）或 Windows 11，64 位元",
+  "minimum": [
+   "雙核心處理器",
+   "8 GB 記憶體",
+   "2 GB 可用磁碟空間（含造型圖片與語音模型快取）",
+   "首次啟動需要網路以下載官方造型目錄"
+  ],
+  "recommended": [
+   "16 GB 記憶體",
+   "NVIDIA 顯示卡 6 GB 以上顯示記憶體（本機 AI 翻譯）",
+   "已安裝 Ollama（本機 AI 翻譯，選用）"
+  ],
+  "tested_on": "Windows 10 19045、NVIDIA GeForce RTX 3050 8 GB、16 GB 記憶體",
+  "note_zh": "最低需求為依元件需求估計，尚未在低階電腦實測；本機 AI 翻譯為選用功能，沒有顯示卡時仍可使用字典翻譯。"
+ },
+ "latest": {
+  "version": "0.2.0",
+  "tag": "v0.2.0",
+  "released_at": "2026-12-15",
+  "prerelease": true,
+  "file_name": "AimSync-AI_0.2.0_x64-setup.exe",
+  "size_bytes": 75748751,
+  "sha256": "ae38b8f5c5f0c812f8f9468ab772add5e1866c22a915ba37cf09551a8c769312",
+  "download_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/download/v0.2.0/AimSync-AI_0.2.0_x64-setup.exe",
+  "page_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/tag/v0.2.0",
+  "notes_zh": "- 造型圖鑑改用 Riot Games 公開內容目錄（官方）：1443 款造型、2997 個炫彩、2746 個升級等級，每個炫彩使用自己的官方圖片；首次啟動即有資料，自動檢查更新並快取圖片。\n- 造型中心：每日商店、夜市（原價、折扣後價格、節省 VP）、願望清單、收藏特定炫彩、商店歷史紀錄（搜尋、匯出 CSV、刪除）。\n- 通知中心與 Windows 桌面通知，每種通知都可以個別開關。\n- 滑鼠：DPI 設定引導、免尺模式（不知道 DPI 也能比較靈敏度）、經查證的原廠規格與來源、DPI 來源標示、技術限制說明。\n- Google 登入（系統瀏覽器、PKCE、登入資訊以 Windows DPAPI 加密保存）、會員中心、授權序號兌換、帳號連接頁（Riot 帳號待官方授權）。\n- 新品牌標誌與程式圖示。\n- 導覽重新分為「主要功能」「造型中心」「個人中心」。\n- 軟體更新：啟動時讀取官方發布清單（GitHub Releases），顯示目前與最新版本、檔案大小、發布日期、數位簽章狀態與 SHA-256，可在瀏覽器開啟下載頁；有新版本時會通知，不會自動下載，也不會執行任何安裝檔。\n- AI 翻譯品質：以 120 則繁中／英文雙向訊息評測後修正站點字母大小寫、拼字容錯誤判（例如 close 被當成 Clove）與中英混合訊息漏譯；字典結果改由 AI 潤飾成通順句子；已安裝 qwen3:4b-instruct-2507 時預設使用（完整翻譯率 95.8%）。\n- AI 教練：沒有命中率的訓練模式不再被誤判為最弱項目。",
+  "known_issues": null,
+  "signature": {
+   "signed": false,
+   "note_zh": "安裝檔目前沒有程式碼簽章憑證，Windows 可能顯示「Windows 已保護您的電腦」。請以 SHA-256 確認檔案完整後再執行。"
+  }
+ },
+ "releases": [
+  {
+   "version": "0.2.0",
+   "tag": "v0.2.0",
+   "released_at": "2026-12-15",
+   "prerelease": true,
+   "file_name": "AimSync-AI_0.2.0_x64-setup.exe",
+   "size_bytes": 75748751,
+   "sha256": "ae38b8f5c5f0c812f8f9468ab772add5e1866c22a915ba37cf09551a8c769312",
+   "download_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/download/v0.2.0/AimSync-AI_0.2.0_x64-setup.exe",
+   "page_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/tag/v0.2.0",
+   "notes_zh": "- 造型圖鑑改用 Riot Games 公開內容目錄（官方）：1443 款造型、2997 個炫彩、2746 個升級等級，每個炫彩使用自己的官方圖片；首次啟動即有資料，自動檢查更新並快取圖片。\n- 造型中心：每日商店、夜市（原價、折扣後價格、節省 VP）、願望清單、收藏特定炫彩、商店歷史紀錄（搜尋、匯出 CSV、刪除）。\n- 通知中心與 Windows 桌面通知，每種通知都可以個別開關。\n- 滑鼠：DPI 設定引導、免尺模式（不知道 DPI 也能比較靈敏度）、經查證的原廠規格與來源、DPI 來源標示、技術限制說明。\n- Google 登入（系統瀏覽器、PKCE、登入資訊以 Windows DPAPI 加密保存）、會員中心、授權序號兌換、帳號連接頁（Riot 帳號待官方授權）。\n- 新品牌標誌與程式圖示。\n- 導覽重新分為「主要功能」「造型中心」「個人中心」。\n- 軟體更新：啟動時讀取官方發布清單（GitHub Releases），顯示目前與最新版本、檔案大小、發布日期、數位簽章狀態與 SHA-256，可在瀏覽器開啟下載頁；有新版本時會通知，不會自動下載，也不會執行任何安裝檔。\n- AI 翻譯品質：以 120 則繁中／英文雙向訊息評測後修正站點字母大小寫、拼字容錯誤判（例如 close 被當成 Clove）與中英混合訊息漏譯；字典結果改由 AI 潤飾成通順句子；已安裝 qwen3:4b-instruct-2507 時預設使用（完整翻譯率 95.8%）。\n- AI 教練：沒有命中率的訓練模式不再被誤判為最弱項目。",
+   "known_issues": null,
+   "signature": {
+    "signed": false,
+    "note_zh": "安裝檔目前沒有程式碼簽章憑證，Windows 可能顯示「Windows 已保護您的電腦」。請以 SHA-256 確認檔案完整後再執行。"
+   }
+  }
+ ]
+}
