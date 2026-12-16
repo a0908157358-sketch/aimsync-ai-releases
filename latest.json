@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "product": "AimSync AI",
- "updated_at": "2026-12-16",
+ "updated_at": "2026-12-17",
  "requirements": {
   "os": "Windows 10（1809 以上）或 Windows 11，64 位元",
   "minimum": [
@@ -19,16 +19,16 @@
   "note_zh": "最低需求為依元件需求估計，尚未在低階電腦實測；本機 AI 翻譯為選用功能，沒有顯示卡時仍可使用字典翻譯。"
  },
  "latest": {
-  "version": "0.3.0",
-  "tag": "v0.3.0",
-  "released_at": "2026-12-16",
+  "version": "0.4.0",
+  "tag": "v0.4.0",
+  "released_at": "2026-12-17",
   "prerelease": true,
-  "file_name": "AimSync-AI_0.3.0_x64-setup.exe",
-  "size_bytes": 75971915,
-  "sha256": "668081b3909c44dba4dd1f3631adf4d50322f0880134062e3d14d88a68817f06",
-  "download_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/download/v0.3.0/AimSync-AI_0.3.0_x64-setup.exe",
-  "page_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/tag/v0.3.0",
-  "notes_zh": "- **首次使用精靈（10 步）**：品牌歡迎、Google 登入（可略過）、隱私與權限說明（必讀）、硬體偵測、AI 模式建議、模型安裝、滑鼠偵測、功能介紹、翻譯測試、完成。非必要步驟都可以略過。\n- **AI 模型管理**：偵測處理器、記憶體、顯示卡與顯示記憶體、磁碟空間、Ollama 與已安裝的翻譯／語音模型；效能、平衡、品質三種模式並依硬體建議；下載前顯示大小並需同意，下載中可暫停、繼續、取消（刪除未完成檔案）、失敗重試；可移除模型與釋放記憶體。全部在 APP 內完成，不需輸入指令。\n- **翻譯品質**：注音輸入同音錯字容錯（例如「柴包」→ 拆包）、否定詞與玩家名稱檢查（遺漏時自動重譯一次）、AI 輸出簡體字自動轉繁體、術語字典新增技能類與常用聊天語（198 條）。\n- **故障診斷**：一鍵檢查雲端服務、Google 登入、會員伺服器、Ollama、AI 模型、文字辨識語言、麥克風與音訊、視窗擷取、滑鼠、造型目錄、更新服務，顯示原因與處理方式，可匯出去識別化報告。\n- **系統匣**：開啟視窗、擷取狀態（擷取中圖示顯示紅點）、遊戲聊天／語音翻譯、停止所有擷取、通知、會員狀態、檢查更新、故障診斷、結束。「關閉視窗縮到系統匣」與「開機自動啟動」都預設關閉；開機啟動只常駐系統匣，不會自動擷取。結束或停止後不會在背景擷取。\n- **問題回報**：APP 與網站都可直接送出到管理後台（翻譯、登入、會員、滑鼠、造型圖鑑、效能、功能建議、其他）；系統資訊與記錄檔需勾選才附上，記錄檔已移除帳號憑證、電子郵件與使用者路徑，送出前需勾選同意。登入後可在 APP 內看到管理員回覆。管理後台可依分類篩選、重新分類與回覆。\n- **安全更新**：APP 內下載新版安裝檔（顯示進度、可取消），自動檢查檔案大小、SHA-256 與 AimSync 更新簽章（ECDSA P-256，以 Windows 內建加密元件驗證），三項全部通過才顯示「安裝更新」按鈕；安裝檔絕不自動執行。\n- **會員**：新增不販售的「PRO 測試 10 分鐘」方案（只有管理員能產生序號，不出現在任何價格或方案頁）；APP 與網站在 PRO 到期時自動回到 FREE，不需重新啟動。\n- 繁體中文客戶端聊天：OCR 把兩行讀成一行時，會在頻道標籤處拆開；冒號被漏讀時（例如「(群組) 小安等我一下」）仍視為新訊息，並依同一畫面出現過的玩家名稱拆出名稱，避免重複翻譯。\n- 本機資料保護：升級時若資料庫結構需要更新，會先在資料夾的 `backups/` 建立完整副本（保留最近 3 份），備份失敗就不升級。\n- 會員剩餘時間（APP 與網站）以伺服器時間為準即時倒數。",
+  "file_name": "AimSync-AI_0.4.0_x64-setup.exe",
+  "size_bytes": 75976257,
+  "sha256": "95aa737fefddfcdf71f6e0a1a91db7a7ddd97fa592c4c14cd39915a6d2651b0e",
+  "download_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/download/v0.4.0/AimSync-AI_0.4.0_x64-setup.exe",
+  "page_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/tag/v0.4.0",
+  "notes_zh": "公開測試版（免費；付款尚未開放）。\n\n- 首頁改為個人控制中心：AI 翻譯、滑鼠、會員、版本四個狀態卡；近 7 天訓練、目前瞄準設定、常用功能、最近活動與通知。所有數字都來自這台電腦或伺服器的真實資料，沒有資料時顯示「開始使用」步驟清單。\n- 側欄重新分組：主要功能、造型中心、個人中心、系統。每日商店與夜市移到造型中心最後並標示「截圖匯入」（自動同步需 Riot 官方授權，尚未開放）；帳號連接改由會員中心進入。\n- PRO 開始提供實際功能：90 天趨勢與設定變更前後比較、AI 教練每週報告與分析存檔。免費版的 7／30 天趨勢、AI 教練特性分析與每日課表、翻譯、訓練、滑鼠工具都不受影響；已儲存的分析不會因方案變更而刪除。\n- 會員中心：顯示已解鎖（或 PRO 另外包含）的功能，方案比較改為 FREE／PRO 對照表；價格仍為預覽，尚未開放付款。\n- 設定頁的翻譯模型清單只列出已測試的模型（4B 標準、2B 輕量），不再列出電腦上其他用途的 Ollama 模型。\n- 官網加入 sitemap.xml、robots.txt 與完整網址的分享圖片。\n- 雲端功能清單（v04）：新增三項免費功能說明、兩項 PRO 功能改為可使用；升級前先備份。",
   "known_issues": null,
   "signature": {
    "signed": false,
@@ -36,11 +36,33 @@
   },
   "update_signature": {
    "alg": "ecdsa-p256-sha256",
-   "sig": "pCsjsnEbPLitIBgQMLAuJlbVU/8wErKKqkmMPgzdz5CSUJ5HvhQw1LMDD1iogYG0p2xx6vUcB+6FL4wDKRJIZQ==",
+   "sig": "g2Tg6Y/cONctqhA1Z9NUJZLandVjzooWIfHun44g1vR/2pwJrREG62NCZCGGQq9h8PHbAqL1Pll07uC50PJoWw==",
    "key_id": "6416886b"
   }
  },
  "releases": [
+  {
+   "version": "0.4.0",
+   "tag": "v0.4.0",
+   "released_at": "2026-12-17",
+   "prerelease": true,
+   "file_name": "AimSync-AI_0.4.0_x64-setup.exe",
+   "size_bytes": 75976257,
+   "sha256": "95aa737fefddfcdf71f6e0a1a91db7a7ddd97fa592c4c14cd39915a6d2651b0e",
+   "download_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/download/v0.4.0/AimSync-AI_0.4.0_x64-setup.exe",
+   "page_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/tag/v0.4.0",
+   "notes_zh": "公開測試版（免費；付款尚未開放）。\n\n- 首頁改為個人控制中心：AI 翻譯、滑鼠、會員、版本四個狀態卡；近 7 天訓練、目前瞄準設定、常用功能、最近活動與通知。所有數字都來自這台電腦或伺服器的真實資料，沒有資料時顯示「開始使用」步驟清單。\n- 側欄重新分組：主要功能、造型中心、個人中心、系統。每日商店與夜市移到造型中心最後並標示「截圖匯入」（自動同步需 Riot 官方授權，尚未開放）；帳號連接改由會員中心進入。\n- PRO 開始提供實際功能：90 天趨勢與設定變更前後比較、AI 教練每週報告與分析存檔。免費版的 7／30 天趨勢、AI 教練特性分析與每日課表、翻譯、訓練、滑鼠工具都不受影響；已儲存的分析不會因方案變更而刪除。\n- 會員中心：顯示已解鎖（或 PRO 另外包含）的功能，方案比較改為 FREE／PRO 對照表；價格仍為預覽，尚未開放付款。\n- 設定頁的翻譯模型清單只列出已測試的模型（4B 標準、2B 輕量），不再列出電腦上其他用途的 Ollama 模型。\n- 官網加入 sitemap.xml、robots.txt 與完整網址的分享圖片。\n- 雲端功能清單（v04）：新增三項免費功能說明、兩項 PRO 功能改為可使用；升級前先備份。",
+   "known_issues": null,
+   "signature": {
+    "signed": false,
+    "note_zh": "安裝檔目前沒有 Windows 程式碼簽章憑證，Windows 可能顯示「Windows 已保護您的電腦」。APP 內更新會自動檢查 SHA-256 與 AimSync 更新簽章（ECDSA P-256），全部通過才提供安裝；自行下載時請以 SHA-256 確認檔案完整。"
+   },
+   "update_signature": {
+    "alg": "ecdsa-p256-sha256",
+    "sig": "g2Tg6Y/cONctqhA1Z9NUJZLandVjzooWIfHun44g1vR/2pwJrREG62NCZCGGQq9h8PHbAqL1Pll07uC50PJoWw==",
+    "key_id": "6416886b"
+   }
+  },
   {
    "version": "0.3.0",
    "tag": "v0.3.0",
