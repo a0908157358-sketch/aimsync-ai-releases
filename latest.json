@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "product": "AimSync AI",
- "updated_at": "2026-12-17",
+ "updated_at": "2026-12-18",
  "requirements": {
   "os": "Windows 10（1809 以上）或 Windows 11，64 位元",
   "minimum": [
@@ -19,16 +19,16 @@
   "note_zh": "最低需求為依元件需求估計，尚未在低階電腦實測；本機 AI 翻譯為選用功能，沒有顯示卡時仍可使用字典翻譯。"
  },
  "latest": {
-  "version": "0.4.2",
-  "tag": "v0.4.2",
-  "released_at": "2026-12-17",
+  "version": "0.4.3",
+  "tag": "v0.4.3",
+  "released_at": "2026-12-18",
   "prerelease": true,
-  "file_name": "AimSync-AI_0.4.2_x64-setup.exe",
-  "size_bytes": 76061125,
-  "sha256": "ccce15c00ebffa080f6f8f49b142daaef8a39e8c893d204df93587b5e0d35532",
-  "download_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/download/v0.4.2/AimSync-AI_0.4.2_x64-setup.exe",
-  "page_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/tag/v0.4.2",
-  "notes_zh": "公開測試版（免費；付款尚未開放）。\n\n- PRO 權限全部改由 APP 後端檢查：AI 每日及每週報告、AI 個人化訓練課表、進階設定前後比較改在後端計算，計算前先確認會員權限；儲存 AI 分析需要 PRO。\n- 完整歷史趨勢：沒有 PRO 時，後端只提供最近 61 天的訓練紀錄給趨勢與分析使用（免費版的 7／30 天趨勢、靈敏度洞察不受影響；最近 50 筆紀錄清單與資料匯出不受限制）。\n- 11 項 PRO 功能全部由 APP 後端依伺服器回傳的權限與到期時間檢查，介面只負責顯示。",
+  "file_name": "AimSync-AI_0.4.3_x64-setup.exe",
+  "size_bytes": 76067634,
+  "sha256": "39e5874002fcffce8fd82577627c89374434c5d74a6b8ad11e6b885973bb713b",
+  "download_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/download/v0.4.3/AimSync-AI_0.4.3_x64-setup.exe",
+  "page_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/tag/v0.4.3",
+  "notes_zh": "公開測試版（免費；付款尚未開放）。\n\n- 修正：浮動字幕在「位置編輯模式」下按「開始自動翻譯」會讓 APP 停止回應。原因是開始翻譯時，列出視窗的步驟在持有資料庫鎖的情況下等待 APP 自己的視窗回應，而主執行緒正好在等同一把鎖（互相等待）；另外字幕視窗有一段畫面程式不停重新執行，使這種情況很容易發生。現在列出視窗不再持有鎖、不詢問 APP 自己的視窗，並修正重複執行的問題。\n- 開始翻譯時自動保存字幕位置、結束編輯模式，字幕回到不搶焦點、滑鼠可穿透的一般顯示。\n- 效能：修正浮動字幕視窗在背景持續重新整理的問題。高負載測試中 APP 的 CPU 使用率由約 33% 降到約 2%，記憶體由約 1.2 GB 降到約 0.5 GB（長時間測試不再持續增加）。\n- 效能：本機 AI 翻譯模型改用較小的上下文長度，顯示記憶體少用約 290 MB（翻譯內容不變）。\n- 效能：畫面擷取只從顯示卡複製聊天框範圍；暫停翻譯時完全釋放畫面擷取，繼續時重新開始。\n- 翻譯佇列：同一則訊息的新舊讀取只翻譯最新的一次；聊天框捲動造成的相同訊息重新辨識會沿用剛完成的翻譯（數字、點位、否定詞不同時一定重新翻譯）；已離開字幕超過 30 秒仍在排隊的訊息不再送給 AI。\n- 新增自適應效能模式：依整台電腦的實際 CPU／GPU 負載（Windows 公開效能計數器），在高負載且聊天安靜時降低辨識頻率；有新訊息時立即回到設定的頻率。\n- 每日商店與夜市移出主選單，官網不再以商店功能為主要賣點：Riot 開發者政策將「線上商店追蹤」列為未核准用途，官方 API 也沒有個人商店資料。程式與已匯入的資料保留，首頁在有匯入資料時才顯示入口。不提供 Riot 帳號連結（需 Riot 審核並取得正式 API 金鑰）。",
   "known_issues": null,
   "signature": {
    "signed": false,
@@ -36,11 +36,33 @@
   },
   "update_signature": {
    "alg": "ecdsa-p256-sha256",
-   "sig": "4lEtM6rj6+OI+twpgjAHfAInhaaPVvf6U7LPDmf7eN5Oq8cTz71fWxK5gLNJI158BzML38/H7ONaiWY7n0Cvig==",
+   "sig": "Hg9Or33FEIrUvQtNGaWRGECa8UykgVWmHzTuRgcNhyP4AYLLn5O97Sbwd2DNYNsVoUQ5YBHwIf7AGlWZja87uA==",
    "key_id": "6416886b"
   }
  },
  "releases": [
+  {
+   "version": "0.4.3",
+   "tag": "v0.4.3",
+   "released_at": "2026-12-18",
+   "prerelease": true,
+   "file_name": "AimSync-AI_0.4.3_x64-setup.exe",
+   "size_bytes": 76067634,
+   "sha256": "39e5874002fcffce8fd82577627c89374434c5d74a6b8ad11e6b885973bb713b",
+   "download_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/download/v0.4.3/AimSync-AI_0.4.3_x64-setup.exe",
+   "page_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/tag/v0.4.3",
+   "notes_zh": "公開測試版（免費；付款尚未開放）。\n\n- 修正：浮動字幕在「位置編輯模式」下按「開始自動翻譯」會讓 APP 停止回應。原因是開始翻譯時，列出視窗的步驟在持有資料庫鎖的情況下等待 APP 自己的視窗回應，而主執行緒正好在等同一把鎖（互相等待）；另外字幕視窗有一段畫面程式不停重新執行，使這種情況很容易發生。現在列出視窗不再持有鎖、不詢問 APP 自己的視窗，並修正重複執行的問題。\n- 開始翻譯時自動保存字幕位置、結束編輯模式，字幕回到不搶焦點、滑鼠可穿透的一般顯示。\n- 效能：修正浮動字幕視窗在背景持續重新整理的問題。高負載測試中 APP 的 CPU 使用率由約 33% 降到約 2%，記憶體由約 1.2 GB 降到約 0.5 GB（長時間測試不再持續增加）。\n- 效能：本機 AI 翻譯模型改用較小的上下文長度，顯示記憶體少用約 290 MB（翻譯內容不變）。\n- 效能：畫面擷取只從顯示卡複製聊天框範圍；暫停翻譯時完全釋放畫面擷取，繼續時重新開始。\n- 翻譯佇列：同一則訊息的新舊讀取只翻譯最新的一次；聊天框捲動造成的相同訊息重新辨識會沿用剛完成的翻譯（數字、點位、否定詞不同時一定重新翻譯）；已離開字幕超過 30 秒仍在排隊的訊息不再送給 AI。\n- 新增自適應效能模式：依整台電腦的實際 CPU／GPU 負載（Windows 公開效能計數器），在高負載且聊天安靜時降低辨識頻率；有新訊息時立即回到設定的頻率。\n- 每日商店與夜市移出主選單，官網不再以商店功能為主要賣點：Riot 開發者政策將「線上商店追蹤」列為未核准用途，官方 API 也沒有個人商店資料。程式與已匯入的資料保留，首頁在有匯入資料時才顯示入口。不提供 Riot 帳號連結（需 Riot 審核並取得正式 API 金鑰）。",
+   "known_issues": null,
+   "signature": {
+    "signed": false,
+    "note_zh": "安裝檔目前沒有 Windows 程式碼簽章憑證，Windows 可能顯示「Windows 已保護您的電腦」。APP 內更新會自動檢查 SHA-256 與 AimSync 更新簽章（ECDSA P-256），全部通過才提供安裝；自行下載時請以 SHA-256 確認檔案完整。"
+   },
+   "update_signature": {
+    "alg": "ecdsa-p256-sha256",
+    "sig": "Hg9Or33FEIrUvQtNGaWRGECa8UykgVWmHzTuRgcNhyP4AYLLn5O97Sbwd2DNYNsVoUQ5YBHwIf7AGlWZja87uA==",
+    "key_id": "6416886b"
+   }
+  },
   {
    "version": "0.4.2",
    "tag": "v0.4.2",
