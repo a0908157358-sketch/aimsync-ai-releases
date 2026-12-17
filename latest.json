@@ -19,16 +19,16 @@
   "note_zh": "最低需求為依元件需求估計，尚未在低階電腦實測；本機 AI 翻譯為選用功能，沒有顯示卡時仍可使用字典翻譯。"
  },
  "latest": {
-  "version": "0.4.1",
-  "tag": "v0.4.1",
+  "version": "0.4.2",
+  "tag": "v0.4.2",
   "released_at": "2026-12-17",
   "prerelease": true,
-  "file_name": "AimSync-AI_0.4.1_x64-setup.exe",
-  "size_bytes": 76037821,
-  "sha256": "46653e72e476f9d6b01e8c30d4bcc78f6c1dc6eede554316d2a932d6ec482523",
-  "download_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/download/v0.4.1/AimSync-AI_0.4.1_x64-setup.exe",
-  "page_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/tag/v0.4.1",
-  "notes_zh": "公開測試版（免費；付款尚未開放）。依實際使用回饋修正兩項核心問題。\n\n- **單螢幕浮動字幕**：新增「浮動字幕」模式，以無標題列、無邊框、透明背景的一般 Windows 置頂視窗顯示翻譯；不搶焦點、滑鼠可穿透，不會打斷遊戲操作。可調整背景透明度、字體大小、行數、停留時間、顯示原文／譯文／兩者、來源標籤（聊天／語音）；新字幕淡入、舊字幕自動淡出；位置（左上、右上、左下、右下、下方中央、自訂拖曳）與樣式自動儲存，可選擇顯示在哪個螢幕。預設位置依螢幕比例計算，避開常見的小地圖、擊殺訊息、技能列與武器資訊區。\n- **三種字幕模式**：A 浮動字幕（單螢幕）、B 獨立字幕視窗（雙螢幕）、C 只在 APP 內查看完整紀錄。\n- **自訂快捷鍵**：顯示／隱藏字幕（Ctrl+Alt+S）、暫停／繼續翻譯（Ctrl+Alt+P）、切換字幕模式（Ctrl+Alt+M）、編輯字幕位置（Ctrl+Alt+E）。快捷鍵必須包含 Ctrl 或 Alt，不會佔用遊戲的移動、技能或數字鍵；被其他程式佔用時會顯示。\n- **相容性說明**：視窗化全螢幕（無邊框）與視窗模式可顯示；獨佔全螢幕時 Windows 不保證任何視窗能顯示在遊戲上方，APP 會提示改用無邊框或模式 B，不會強行繞過。浮動字幕不注入遊戲、不攔截遊戲畫面、不讀取遊戲記憶體。目前只在獨立的模擬全螢幕視窗驗證，尚未在實際遊戲中驗收。\n- **FREE／PRO 重新規劃**：免費版保留文字翻譯、基礎即時語音翻譯與遊戲聊天擷取（一次一個來源）、基本字幕（三種模式、大小、透明度、位置、行數）、完整造型圖鑑與炫彩、願望清單、滑鼠硬體辨識、DPI 與回報率測試、靈敏度計算器（2 組設定檔）、基礎訓練、7／30 天趨勢、AI 教練特性分析與基礎課表、資料匯出與刪除、安全更新。免費版的翻譯準確度與字幕閱讀不受任何限制。\n- **PRO 新增 9 項實際功能**（另含 v0.4.0 的 2 項）：聊天與語音雙來源同時翻譯、進階字幕主題（字型、顏色、儲存最多 8 組主題）、個人化翻譯術語、多組靈敏度設定檔（不限數量）、進階滑鼠硬體分析報告、多次硬體測量比較、AI 個人化訓練課表、進階自訂訓練模式、AI 每日分析報告、進階設定前後比較、完整歷史趨勢（90 天與全部紀錄）。每項都由 APP 後端依伺服器回傳的權限與到期時間檢查（離線時同樣檢查到期），不只是隱藏按鈕。\n- 進階即時語音翻譯仍在開發中、遊戲聊天進階自動翻譯仍待授權，兩者不列為可使用、不販售。\n- 會員中心新增「PRO 功能與使用方式」，各頁面的 PRO 區塊標示 PRO；不會重複跳出購買提示。PRO 到期後已建立的術語、設定檔與紀錄都保留，只是不能再新增。\n- 雲端功能清單（v05）：與 APP、官網價格頁、管理後台同步；升級前先備份。\n- 價格不變（FREE NT$0；PRO 30 天 NT$49、90 天 NT$129、365 天 NT$399），仍只提供人工授權序號，付款尚未開放。",
+  "file_name": "AimSync-AI_0.4.2_x64-setup.exe",
+  "size_bytes": 76061125,
+  "sha256": "ccce15c00ebffa080f6f8f49b142daaef8a39e8c893d204df93587b5e0d35532",
+  "download_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/download/v0.4.2/AimSync-AI_0.4.2_x64-setup.exe",
+  "page_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/tag/v0.4.2",
+  "notes_zh": "公開測試版（免費；付款尚未開放）。\n\n- PRO 權限全部改由 APP 後端檢查：AI 每日及每週報告、AI 個人化訓練課表、進階設定前後比較改在後端計算，計算前先確認會員權限；儲存 AI 分析需要 PRO。\n- 完整歷史趨勢：沒有 PRO 時，後端只提供最近 61 天的訓練紀錄給趨勢與分析使用（免費版的 7／30 天趨勢、靈敏度洞察不受影響；最近 50 筆紀錄清單與資料匯出不受限制）。\n- 11 項 PRO 功能全部由 APP 後端依伺服器回傳的權限與到期時間檢查，介面只負責顯示。",
   "known_issues": null,
   "signature": {
    "signed": false,
@@ -36,11 +36,33 @@
   },
   "update_signature": {
    "alg": "ecdsa-p256-sha256",
-   "sig": "luSUezrkPRCtny6FkcmV7O1rxMQ+XbPm4iP+68aR63FtqHoSsbfLdW5kCQ8tKk7W/rqMCs2J8DeFhCkQNHjQ4w==",
+   "sig": "4lEtM6rj6+OI+twpgjAHfAInhaaPVvf6U7LPDmf7eN5Oq8cTz71fWxK5gLNJI158BzML38/H7ONaiWY7n0Cvig==",
    "key_id": "6416886b"
   }
  },
  "releases": [
+  {
+   "version": "0.4.2",
+   "tag": "v0.4.2",
+   "released_at": "2026-12-17",
+   "prerelease": true,
+   "file_name": "AimSync-AI_0.4.2_x64-setup.exe",
+   "size_bytes": 76061125,
+   "sha256": "ccce15c00ebffa080f6f8f49b142daaef8a39e8c893d204df93587b5e0d35532",
+   "download_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/download/v0.4.2/AimSync-AI_0.4.2_x64-setup.exe",
+   "page_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/tag/v0.4.2",
+   "notes_zh": "公開測試版（免費；付款尚未開放）。\n\n- PRO 權限全部改由 APP 後端檢查：AI 每日及每週報告、AI 個人化訓練課表、進階設定前後比較改在後端計算，計算前先確認會員權限；儲存 AI 分析需要 PRO。\n- 完整歷史趨勢：沒有 PRO 時，後端只提供最近 61 天的訓練紀錄給趨勢與分析使用（免費版的 7／30 天趨勢、靈敏度洞察不受影響；最近 50 筆紀錄清單與資料匯出不受限制）。\n- 11 項 PRO 功能全部由 APP 後端依伺服器回傳的權限與到期時間檢查，介面只負責顯示。",
+   "known_issues": null,
+   "signature": {
+    "signed": false,
+    "note_zh": "安裝檔目前沒有 Windows 程式碼簽章憑證，Windows 可能顯示「Windows 已保護您的電腦」。APP 內更新會自動檢查 SHA-256 與 AimSync 更新簽章（ECDSA P-256），全部通過才提供安裝；自行下載時請以 SHA-256 確認檔案完整。"
+   },
+   "update_signature": {
+    "alg": "ecdsa-p256-sha256",
+    "sig": "4lEtM6rj6+OI+twpgjAHfAInhaaPVvf6U7LPDmf7eN5Oq8cTz71fWxK5gLNJI158BzML38/H7ONaiWY7n0Cvig==",
+    "key_id": "6416886b"
+   }
+  },
   {
    "version": "0.4.1",
    "tag": "v0.4.1",
