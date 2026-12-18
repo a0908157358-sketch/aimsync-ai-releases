@@ -19,16 +19,16 @@
   "note_zh": "最低需求為依元件需求估計，尚未在低階電腦實測；本機 AI 翻譯為選用功能，沒有顯示卡時仍可使用字典翻譯。"
  },
  "latest": {
-  "version": "0.4.3",
-  "tag": "v0.4.3",
+  "version": "0.5.0",
+  "tag": "v0.5.0",
   "released_at": "2026-12-18",
   "prerelease": true,
-  "file_name": "AimSync-AI_0.4.3_x64-setup.exe",
-  "size_bytes": 76067634,
-  "sha256": "39e5874002fcffce8fd82577627c89374434c5d74a6b8ad11e6b885973bb713b",
-  "download_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/download/v0.4.3/AimSync-AI_0.4.3_x64-setup.exe",
-  "page_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/tag/v0.4.3",
-  "notes_zh": "公開測試版（免費；付款尚未開放）。\n\n- 修正：浮動字幕在「位置編輯模式」下按「開始自動翻譯」會讓 APP 停止回應。原因是開始翻譯時，列出視窗的步驟在持有資料庫鎖的情況下等待 APP 自己的視窗回應，而主執行緒正好在等同一把鎖（互相等待）；另外字幕視窗有一段畫面程式不停重新執行，使這種情況很容易發生。現在列出視窗不再持有鎖、不詢問 APP 自己的視窗，並修正重複執行的問題。\n- 開始翻譯時自動保存字幕位置、結束編輯模式，字幕回到不搶焦點、滑鼠可穿透的一般顯示。\n- 效能：修正浮動字幕視窗在背景持續重新整理的問題。高負載測試中 APP 的 CPU 使用率由約 33% 降到約 2%，記憶體由約 1.2 GB 降到約 0.5 GB（長時間測試不再持續增加）。\n- 效能：本機 AI 翻譯模型改用較小的上下文長度，顯示記憶體少用約 290 MB（翻譯內容不變）。\n- 效能：畫面擷取只從顯示卡複製聊天框範圍；暫停翻譯時完全釋放畫面擷取，繼續時重新開始。\n- 翻譯佇列：同一則訊息的新舊讀取只翻譯最新的一次；聊天框捲動造成的相同訊息重新辨識會沿用剛完成的翻譯（數字、點位、否定詞不同時一定重新翻譯）；已離開字幕超過 30 秒仍在排隊的訊息不再送給 AI。\n- 新增自適應效能模式：依整台電腦的實際 CPU／GPU 負載（Windows 公開效能計數器），在高負載且聊天安靜時降低辨識頻率；有新訊息時立即回到設定的頻率。\n- 每日商店與夜市移出主選單，官網不再以商店功能為主要賣點：Riot 開發者政策將「線上商店追蹤」列為未核准用途，官方 API 也沒有個人商店資料。程式與已匯入的資料保留，首頁在有匯入資料時才顯示入口。不提供 Riot 帳號連結（需 Riot 審核並取得正式 API 金鑰）。",
+  "file_name": "AimSync-AI_0.5.0_x64-setup.exe",
+  "size_bytes": 76119668,
+  "sha256": "003cd0514a0543c12e15a852939a8c2fde6f03eaab06f145804590e79b3cd362",
+  "download_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/download/v0.5.0/AimSync-AI_0.5.0_x64-setup.exe",
+  "page_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/tag/v0.5.0",
+  "notes_zh": "公開測試版（免費；付款尚未開放）。\n\n- 每日商店與夜市頁面恢復：顯示造型中英文名稱、武器、階級、VP、圖片、炫彩、等級數、重置倒數、上次同步、手動重新整理、歷史紀錄與願望清單比對。夜市「沒有資料」與「同步失敗」分開顯示。\n- 商店資料來源與頁面分離。官方自動同步顯示「等待授權」（缺少 Riot 正式 API 金鑰、帳號登入核准與官方商店資料介面），按重新整理會顯示明確的失敗原因，並保留上一次成功的資料與日期；不使用假資料、非公開介面或你的登入資訊。目前可用的來源是你自己的商店截圖（在本機辨識）或手動輸入。\n- 重置時間依地區分開計算：Riot 未公開，先以 00:00 UTC（台灣 08:00）推估並標示「推估」，匯入含倒數的截圖後自動改用觀測值。\n- 個人中心新增 Riot 帳號連接介面：Riot ID、地區、連接狀態、上次同步、重新授權、切換、解除連接與登入過期提醒。需 Riot 核准後才能實際連接；AimSync AI 不經手 Riot 密碼，權杖只用 Windows 加密儲存在本機，解除連接即刪除。\n- 造型圖鑑新增「最近瀏覽」。\n- 效能模式改為四種：極致省電、平衡、高品質（會提示負載較高）、智慧自適應。自適應模式依整台電腦的 CPU、GPU、記憶體與顯示記憶體負載調整，負載升高需連續 3 次、恢復需連續 5 次，避免來回切換；極高負載時暫緩 AI 精修，負載下降後再補上。\n- 翻譯佇列改為單一工作順序：最新訊息優先、被取代的舊讀取不再翻譯、暫緩的訊息在 2 分鐘內補翻；APP 最小化時減少畫面更新。極致省電模式下閒置 1 分鐘即釋放 AI 模型。\n- 滑鼠軌跡分析新增「直線偏移」指標。\n- 資料設定新增本機資料備份與還原：還原前會先備份目前的資料，備份檔損毀時不會還原。\n- 安全性：修正更新可被降版的問題。過去更新只檢查檔案大小、SHA-256 與簽章，沒有檢查版本是否比目前新，簽章也不包含版本號；現在拒絕安裝相同或較舊的版本，並要求涵蓋版本號的簽章。\n- 官網：新增更新紀錄頁，商店與夜市的說明改為實際狀態。",
   "known_issues": null,
   "signature": {
    "signed": false,
@@ -36,11 +36,35 @@
   },
   "update_signature": {
    "alg": "ecdsa-p256-sha256",
-   "sig": "Hg9Or33FEIrUvQtNGaWRGECa8UykgVWmHzTuRgcNhyP4AYLLn5O97Sbwd2DNYNsVoUQ5YBHwIf7AGlWZja87uA==",
+   "sig": "WLEo5/nTLIUrbkYUIW5d51uaI+2W9d5j5kYXETjiY01uyITwFBNHonS9/+O5bmU7c9+7cHc5ZO7Wcqn0HQ2BEQ==",
+   "release_sig": "xrF7DTBzPVQf3C0LpMroc17frP1wLhqe++yIkpiiXVg5kUw/tWfmwANXLf/cg73oVWSYKHd3wT/YWvzUkyUvuw==",
    "key_id": "6416886b"
   }
  },
  "releases": [
+  {
+   "version": "0.5.0",
+   "tag": "v0.5.0",
+   "released_at": "2026-12-18",
+   "prerelease": true,
+   "file_name": "AimSync-AI_0.5.0_x64-setup.exe",
+   "size_bytes": 76119668,
+   "sha256": "003cd0514a0543c12e15a852939a8c2fde6f03eaab06f145804590e79b3cd362",
+   "download_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/download/v0.5.0/AimSync-AI_0.5.0_x64-setup.exe",
+   "page_url": "https://github.com/a0908157358-sketch/aimsync-ai-releases/releases/tag/v0.5.0",
+   "notes_zh": "公開測試版（免費；付款尚未開放）。\n\n- 每日商店與夜市頁面恢復：顯示造型中英文名稱、武器、階級、VP、圖片、炫彩、等級數、重置倒數、上次同步、手動重新整理、歷史紀錄與願望清單比對。夜市「沒有資料」與「同步失敗」分開顯示。\n- 商店資料來源與頁面分離。官方自動同步顯示「等待授權」（缺少 Riot 正式 API 金鑰、帳號登入核准與官方商店資料介面），按重新整理會顯示明確的失敗原因，並保留上一次成功的資料與日期；不使用假資料、非公開介面或你的登入資訊。目前可用的來源是你自己的商店截圖（在本機辨識）或手動輸入。\n- 重置時間依地區分開計算：Riot 未公開，先以 00:00 UTC（台灣 08:00）推估並標示「推估」，匯入含倒數的截圖後自動改用觀測值。\n- 個人中心新增 Riot 帳號連接介面：Riot ID、地區、連接狀態、上次同步、重新授權、切換、解除連接與登入過期提醒。需 Riot 核准後才能實際連接；AimSync AI 不經手 Riot 密碼，權杖只用 Windows 加密儲存在本機，解除連接即刪除。\n- 造型圖鑑新增「最近瀏覽」。\n- 效能模式改為四種：極致省電、平衡、高品質（會提示負載較高）、智慧自適應。自適應模式依整台電腦的 CPU、GPU、記憶體與顯示記憶體負載調整，負載升高需連續 3 次、恢復需連續 5 次，避免來回切換；極高負載時暫緩 AI 精修，負載下降後再補上。\n- 翻譯佇列改為單一工作順序：最新訊息優先、被取代的舊讀取不再翻譯、暫緩的訊息在 2 分鐘內補翻；APP 最小化時減少畫面更新。極致省電模式下閒置 1 分鐘即釋放 AI 模型。\n- 滑鼠軌跡分析新增「直線偏移」指標。\n- 資料設定新增本機資料備份與還原：還原前會先備份目前的資料，備份檔損毀時不會還原。\n- 安全性：修正更新可被降版的問題。過去更新只檢查檔案大小、SHA-256 與簽章，沒有檢查版本是否比目前新，簽章也不包含版本號；現在拒絕安裝相同或較舊的版本，並要求涵蓋版本號的簽章。\n- 官網：新增更新紀錄頁，商店與夜市的說明改為實際狀態。",
+   "known_issues": null,
+   "signature": {
+    "signed": false,
+    "note_zh": "安裝檔目前沒有 Windows 程式碼簽章憑證，Windows 可能顯示「Windows 已保護您的電腦」。APP 內更新會自動檢查 SHA-256 與 AimSync 更新簽章（ECDSA P-256），全部通過才提供安裝；自行下載時請以 SHA-256 確認檔案完整。"
+   },
+   "update_signature": {
+    "alg": "ecdsa-p256-sha256",
+    "sig": "WLEo5/nTLIUrbkYUIW5d51uaI+2W9d5j5kYXETjiY01uyITwFBNHonS9/+O5bmU7c9+7cHc5ZO7Wcqn0HQ2BEQ==",
+    "release_sig": "xrF7DTBzPVQf3C0LpMroc17frP1wLhqe++yIkpiiXVg5kUw/tWfmwANXLf/cg73oVWSYKHd3wT/YWvzUkyUvuw==",
+    "key_id": "6416886b"
+   }
+  },
   {
    "version": "0.4.3",
    "tag": "v0.4.3",
